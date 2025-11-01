@@ -1,0 +1,41 @@
+.addtodo-container{
+  width: 100%;
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+.addtodo-input{
+  width: 100%;
+  padding: 8px;
+  height: 38px;
+  background-color: rgb(225, 226, 226);
+  border-radius: 3px;
+  box-shadow: 5px 5px 5px 5px rgb(209, 206, 206);
+    display: flex;
+    align-items: center;
+}
+.addtodo-input input{
+  width: 95%;
+  padding: 8px;
+  font-size: 18px;
+  border-radius: 5px;
+  border: none;
+}
+
+.addtodo-button{
+    padding: 5px;
+    border-radius: 3px;
+    box-shadow: 5px 5px 5px 5px rgb(209, 206, 206);
+}
+.addtodo-button button{
+    padding: 10px;
+    width: 100px;
+    border: none;
+    cursor: pointer;
+    background-color: rgb(15, 235, 15);
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 10px;
+    
+}

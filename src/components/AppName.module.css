@@ -1,0 +1,13 @@
+.todo-heding{
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.todo-heding h1{
+  font-size: 50px;
+  font-weight: 700;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: rgb(80, 80, 179);
+  
+}
